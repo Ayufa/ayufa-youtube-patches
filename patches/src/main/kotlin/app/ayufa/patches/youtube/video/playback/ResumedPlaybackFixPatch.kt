@@ -17,7 +17,7 @@ private const val EXTENSION_CLASS = "Lapp/ayufa/extension/youtube/ResumedPlaybac
  * This is deliberately NOT a user-facing patch: it has no name, no
  * options and no settings, so it never appears in the patch list. It is
  * pulled in with `dependsOn` by the "Hide live chat clutter" patch (the
- * patch that targets YouTube 21.30.216), so it is included by default
+ * patch that targets YouTube 21.35.448), so it is included by default
  * in every build for that target. The extension class itself ships in
  * the same extension file that the clutter patch already extends with.
  *

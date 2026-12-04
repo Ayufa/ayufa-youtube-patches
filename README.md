@@ -45,7 +45,7 @@
 
 | 対象アプリ | 対象バージョン | パッチ数 |
 |---|---|---|
-| YouTube | 21.30.216 / 20.26.46 | 2 |
+| YouTube | 21.35.448 / 20.26.46 | 2 |
 
 </details>
 
@@ -59,7 +59,7 @@
 
 ⚠️ **対象バージョンは厳密に合わせてください**（バージョンごとに動作を確認しているため、対象以外には当てられません）。
 
-- YouTube「ライブチャットの余計な表示を隠す」→ **21.30.216**
+- YouTube「ライブチャットの余計な表示を隠す」→ **21.35.448**
 - YouTube「ライブ遅延キーパー」→ **20.26.46**
 
 ## パッチの詳細
@@ -84,7 +84,7 @@
 
 | 項目 | 内容 |
 |---|---|
-| 対象 | YouTube **21.30.216**（本家が推奨している最新の安定版。最新の Android 向け） |
+| 対象 | YouTube **21.35.448**（本家が推奨している最新の安定版。最新の Android 向け） |
 | 何をするか | ライブチャットに出てくる固定コメント（ピン留めされたメッセージ）やアンケート（投票カード）など、チャットを読むときに邪魔な表示を隠します |
 | 調整 | パッチ適用時に、項目を個別に選べます。さらに、適用後は Morphe 設定に専用の「Ayufaパッチ設定」画面ができ、その中の「固定メッセージ（バナー）を隠す」「アンケートを隠す」で、再パッチなしに切り替えられます（次にチャットを開いたときから反映） |
 
@@ -104,12 +104,12 @@
 
 **🎯 Supported versions:**
 
-| 21.30.216 |
+| 21.35.448 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Hide live chat clutter](#hide-live-chat-clutter) | Hides the pinned message banner and poll cards in live chat. Each can be toggled in Morphe settings (Ayufa patch settings) without re-patching. For YouTube 21.30.216. | • Hide pinned message banner<br>• Hide live chat polls |
+| [Hide live chat clutter](#hide-live-chat-clutter) | Hides the pinned message banner and poll cards in live chat. Each can be toggled in Morphe settings (Ayufa patch settings) without re-patching. For YouTube 21.35.448. | • Hide pinned message banner<br>• Hide live chat polls |
 | [Live latency keeper](#live-latency-keeper) | At a fixed interval, momentarily pauses and resumes live stream playback so it snaps back to the live edge (the newest position), no matter how far behind it has fallen. The interval (any value from 0 to 120 minutes, typed in directly) and the on/off switch can be changed in Morphe settings (Ayufa patch settings) without re-patching. For YouTube 20.26.46 (Android 8.0) only. Requires the official Morphe patches to be applied as well. | • Default sync interval (minutes) |
 
 </details>
